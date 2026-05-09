@@ -1,0 +1,17 @@
+{
+  "name": "Program_5",
+  "short_name": "Program_5",
+  "start_url": "/my.html",
+  "display": "fullscreen",
+  "background_color": "#ffff00",
+  "description": "A simple PWA application",
+  "orientation": "portrait-primary",
+  "theme_color": "#2196F3",
+  "icons": [
+    {
+      "src": "/icons/rvce_logo.png",
+      "sizes": "108x108",
+      "type": "image/png"
+    }
+  ]
+}
